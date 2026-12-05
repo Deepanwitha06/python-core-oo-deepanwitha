@@ -1,0 +1,9 @@
+[project]
+name = "electricity-bill"
+version = "0.1.0"
+description = "Electricity bill calculation using tariff slabs"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
