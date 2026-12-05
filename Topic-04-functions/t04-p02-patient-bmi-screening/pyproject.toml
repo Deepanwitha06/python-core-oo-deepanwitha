@@ -1,0 +1,9 @@
+[project]
+name = "patient-bmi-screening"
+version = "0.1.0"
+description = "Calculate and classify patient BMI"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

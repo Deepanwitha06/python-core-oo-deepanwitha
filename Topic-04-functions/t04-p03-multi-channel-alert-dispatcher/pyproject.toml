@@ -1,0 +1,9 @@
+[project]
+name = "multi-channel-alert-dispatcher"
+version = "0.1.0"
+description = "Dispatch alerts to multiple recipients using flexible function parameters"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

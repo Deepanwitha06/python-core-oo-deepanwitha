@@ -1,0 +1,9 @@
+[project]
+name = "resilient-exchange-rate-client"
+version = "0.1.0"
+description = "Exchange rate client with retry and TTL cache decorators"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
