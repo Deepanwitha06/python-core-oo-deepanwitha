@@ -1,0 +1,9 @@
+[project]
+name = "suspicious-ip-extraction"
+version = "0.1.0"
+description = "Extract suspicious IP addresses from server logs"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
