@@ -1,0 +1,9 @@
+[project]
+name = "composable-discount-rules-engine"
+version = "0.1.0"
+description = "A composable discount engine using first-class functions and closures"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
