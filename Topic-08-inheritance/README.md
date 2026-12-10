@@ -94,3 +94,25 @@ First implement the inheritance version (at least 6 classes). Then refactor to
 composition: `Alert(channel, priority)` where `channel` and `priority` are
 separate objects. Show that the same tests pass for both and write a short note
 on the trade-off.
+
+---
+
+# Problem 5: Insurance Premium Engine with Template Method
+
+**Difficulty:** Hard
+
+**Folder:** `t08-p05-insurance-premium-engine`
+
+## Industry Scenario
+
+An insurer sells health and motor policies. Both follow the same premium
+workflow (base premium, risk loading, discounts, final amount), but each step
+differs by product.
+
+## Problem Statement
+
+Create abstract `Policy` with a concrete `premium()` that calls `base_premium()`,
+`risk_loading()`, and `discounts()`. Implement `HealthPolicy` (base 1 percent of
+sum insured, age 40 and above loads 20 percent of base, smoker loads 30 percent
+of base) and `MotorPolicy` (base 3 percent of IDV, minus no-claim bonus
+percentage).
