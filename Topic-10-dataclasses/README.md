@@ -91,3 +91,23 @@ Create `Config(host='localhost', port=8080, debug=False, tags=[])` as a
 dataclass. Implement `Config.from_dict` that ignores unknown keys (logging a
 warning), `to_json()` using `asdict`, and a copy with changed fields using
 `dataclasses.replace`.
+
+---
+
+# Problem 5: Event-Sourced Account with Typed Events
+
+**Difficulty:** Hard
+
+**Folder:** `t10-p05-event-dataclasses-replay`
+
+## Industry Scenario
+
+A bank stores every account change as an immutable event so that auditors can
+replay history. Events are serialized to JSON for the event store and rebuilt
+later.
+
+## Problem Statement
+
+Create frozen, slotted, keyword-only dataclasses `Deposited` and `Withdrawn`.
+Write `to_dict` and `from_dict` using a type registry, and `replay(events) -> int`
+that derives the balance. Unknown event types raise `UnknownEventError`.
