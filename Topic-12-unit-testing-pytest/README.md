@@ -33,3 +33,22 @@ boundary where a flat discount exceeds the cart value.
 Implement `apply_coupon(total, code)` (`SAVE10` gives 10 percent off, `FLAT200`
 gives 200 off but never below zero, anything else raises `InvalidCouponError`).
 Write a parametrized pytest suite.
+
+---
+
+# Problem 2: Fixtures and Temporary Files for a Sales Report
+
+**Difficulty:** Intermediate
+
+**Folder:** `t12-p02-sales-summary-csv`
+
+## Industry Scenario
+
+A reporting job writes daily CSV summaries. Tests that write into the real
+reports folder polluted each other and failed randomly on CI.
+
+## Problem Statement
+
+Write `write_summary(sales, path)` that groups sales by region and writes a
+sorted CSV. Test it with a `sales_data` fixture and the built-in `tmp_path`
+fixture. Tests must pass in random order.
