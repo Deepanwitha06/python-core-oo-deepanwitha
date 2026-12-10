@@ -52,3 +52,23 @@ reports folder polluted each other and failed randomly on CI.
 Write `write_summary(sales, path)` that groups sales by region and writes a
 sorted CSV. Test it with a `sales_data` fixture and the built-in `tmp_path`
 fixture. Tests must pass in random order.
+
+---
+
+# Problem 3: Testing a Payment Service with a Mocked Gateway
+
+**Difficulty:** Hard
+
+**Folder:** `t12-p03-payment-service-mock`
+
+## Industry Scenario
+
+Tests that called the real payment sandbox were slow, flaky, and sometimes
+created real charges. The team requires tests with no network at all.
+
+## Problem Statement
+
+`PaymentService(gateway).pay(amount, token)` returns `'PAID'` on success,
+retries up to 3 times on `GatewayTimeout`, and returns `'FAILED'` afterwards.
+Test it with `unittest.mock.Mock` and assert how the gateway was called. Block
+sockets in tests.
