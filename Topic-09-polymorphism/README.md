@@ -1,0 +1,34 @@
+# Topic 9 – Polymorphism
+
+## Overview
+
+This topic explores polymorphism in Python: programming against shared interfaces
+via method overriding, duck typing with protocols, abstract base classes with
+factories, the Strategy pattern, and extensible decorator-based registries.
+
+## Learning Objectives
+
+- Write polymorphic functions against a common base interface without type checks.
+- Apply duck typing and structural protocols to keep callers open for extension.
+- Enforce contracts with `abc.ABC` and decouple creation via factory functions.
+- Compose dynamic business rules cleanly with the Strategy pattern.
+- Build extensible plugin registries with decorator registration.
+
+---
+
+# Problem 1: Flooring Cost Estimator for Mixed Room Shapes
+
+**Difficulty:** Easy
+
+**Folder:** `t09-p01-flooring-cost-estimator`
+
+## Industry Scenario
+
+An interior-design firm estimates tiling cost for rooms shaped as rectangles,
+circles (round alcoves), and triangles (corner nooks).
+
+## Problem Statement
+
+Create `Shape` with `area()` and subclasses `Rectangle`, `Circle`, and
+`Triangle`. Write `estimate_cost(shapes, rate_per_sqm)` that works for any shape
+without checking its type.
