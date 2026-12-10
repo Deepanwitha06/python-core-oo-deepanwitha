@@ -71,3 +71,23 @@ it reaches the payment system.
 Create `LineItem(sku, qty, unit_price)` and `Order(order_id, items)`
 dataclasses. `__post_init__` validates that `qty` is positive and the price is
 not negative. `Order.total` is a computed property.
+
+---
+
+# Problem 4: Application Configuration Loader
+
+**Difficulty:** Intermediate
+
+**Folder:** `t10-p04-config-dataclass`
+
+## Industry Scenario
+
+A service loads its configuration from JSON delivered by a config server. Extra
+unknown keys appear after upgrades and must not crash the service.
+
+## Problem Statement
+
+Create `Config(host='localhost', port=8080, debug=False, tags=[])` as a
+dataclass. Implement `Config.from_dict` that ignores unknown keys (logging a
+warning), `to_json()` using `asdict`, and a copy with changed fields using
+`dataclasses.replace`.
