@@ -51,3 +51,23 @@ for users and unambiguous output for debugging.
 
 Create `Employee(emp_id, name, dept, salary)` with `__str__` (for humans) and
 `__repr__` (for developers).
+
+---
+
+# Problem 3: Shopping Cart with Shared Tax Configuration
+
+**Difficulty:** Intermediate
+
+**Folder:** `t07-p03-shopping-cart-with-shared-tax`
+
+## Industry Scenario
+
+A retailer applies one GST rate to all carts. When the government changes the rate,
+it must be changed in one place only.
+
+## Problem Statement
+
+Create `Cart` with a class attribute `TAX_RATE = 0.18`, instance list of items,
+`add_item(name, price, qty)`, a `@classmethod from_items(items)` constructor, and
+a `@staticmethod format_money(value)`. Provide `subtotal`, `tax`, and `total` as
+properties.
