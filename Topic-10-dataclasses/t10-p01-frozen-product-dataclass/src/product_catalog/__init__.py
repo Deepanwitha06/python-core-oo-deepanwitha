@@ -1,0 +1,1 @@
+"""Frozen product catalog package."""
