@@ -73,3 +73,24 @@ Build cooperative mixins `TimestampMixin`, `AuditMixin`, `SoftDeleteMixin`, and
 a `Base` model. Create `Invoice(AuditMixin, TimestampMixin, SoftDeleteMixin, Base)`.
 Each `save()` calls `super().save()`. Print the method resolution order and the
 order in which each step runs.
+
+---
+
+# Problem 4: Escaping Class Explosion: Alerts via Composition
+
+**Difficulty:** Hard
+
+**Folder:** `t08-p04-escaping-class-explosion`
+
+## Industry Scenario
+
+An alerting system grew classes `EmailAlert`, `SmsAlert`, `UrgentEmailAlert`,
+`UrgentSmsAlert`, `UrgentSlackAlert`... Each new channel or priority doubles
+the class count.
+
+## Problem Statement
+
+First implement the inheritance version (at least 6 classes). Then refactor to
+composition: `Alert(channel, priority)` where `channel` and `priority` are
+separate objects. Show that the same tests pass for both and write a short note
+on the trade-off.
