@@ -32,3 +32,22 @@ circles (round alcoves), and triangles (corner nooks).
 Create `Shape` with `area()` and subclasses `Rectangle`, `Circle`, and
 `Triangle`. Write `estimate_cost(shapes, rate_per_sqm)` that works for any shape
 without checking its type.
+
+---
+
+# Problem 2: Checkout with Card, UPI and Wallet
+
+**Difficulty:** Intermediate
+
+**Folder:** `t09-p02-checkout-card-upi-wallet`
+
+## Industry Scenario
+
+A checkout page supports several payment methods, each with its own fee and
+rules. The checkout code must not change when a new method is added.
+
+## Problem Statement
+
+Implement `CardPayment` (2 percent fee), `UpiPayment` (no fee), and
+`WalletPayment` (deducts from a wallet balance), each with `pay(amount) -> str`.
+Write `checkout(methods, amount)` using duck typing only.
