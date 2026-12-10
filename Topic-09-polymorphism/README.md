@@ -92,3 +92,23 @@ Implement a `PricingStrategy` interface and strategies `LastMinute` (plus 40
 percent when departure is within 7 days), `EarlyBird` (minus 15 percent when
 more than 60 days away), and `Loyalty` (Gold minus 5 percent).
 `price(base, context, strategies)` applies applicable strategies in order.
+
+---
+
+# Problem 5: Multi-Country Tax Calculators
+
+**Difficulty:** Hard
+
+**Folder:** `t09-p05-multi-country-tax-calculators`
+
+## Industry Scenario
+
+A global SaaS company charges GST (18 percent) in India, VAT (5 percent) in the
+UAE, and state sales tax in the US (California 7.25 percent). A new country is
+added every few months.
+
+## Problem Statement
+
+Create `TaxPolicy` implementations and a registry decorator `@register('IN')`.
+Write `tax_for(region, amount: Money) -> Money` using your `Money` class from
+7.5. Unknown regions raise `UnknownRegionError`.
