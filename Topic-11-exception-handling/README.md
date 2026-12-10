@@ -33,3 +33,22 @@ asks for more than the balance.
 
 Write `atm_withdraw(balance, user_input)` using `try/except/else`. Handle
 non-numeric input and insufficient funds with friendly messages.
+
+---
+
+# Problem 2: Safe CSV Upload Processing with Clean-up
+
+**Difficulty:** Intermediate
+
+**Folder:** `t11-p02-safe-csv-upload`
+
+## Industry Scenario
+
+Finance uploads CSV files of payments. One bad row must not stop the others,
+and the file must always be closed and a temporary lock removed, even on failure.
+
+## Problem Statement
+
+Process a file where each row has `id,amount`. Collect row-level failures as
+`(line_number, message)` and keep going. Use `with` and `try/finally` to
+guarantee clean-up. Define `InvalidAmountError`.
