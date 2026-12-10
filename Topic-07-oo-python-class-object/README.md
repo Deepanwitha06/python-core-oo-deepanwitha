@@ -1,0 +1,35 @@
+# Topic 7 – OO Python: Class and Object
+
+## Overview
+
+This topic focuses on modeling real-world entities with Python classes and objects,
+covering encapsulation, properties, class vs instance state, factory methods,
+custom exceptions, and special (dunder) methods.
+
+## Learning Objectives
+
+- Model domain state and invariants inside classes.
+- Protect internal state with properties and input validation.
+- Distinguish user-facing (`__str__`) and developer-facing (`__repr__`) representations.
+- Share configuration with class attributes while isolating per-instance state.
+- Use `@classmethod` factories and `@staticmethod` helpers.
+- Build stateful objects with custom exceptions.
+- Implement immutable value objects with operator overloading and hashing.
+
+---
+
+# Problem 1: Savings Account Basics
+
+**Difficulty:** Easy
+
+**Folder:** `t07-p01-savings-account-basics`
+
+## Industry Scenario
+
+A retail bank's mobile app needs an account object that tracks balance and refuses
+withdrawals larger than the balance.
+
+## Problem Statement
+
+Create class `Account` with `owner`, `balance`, `deposit(amount)`, and
+`withdraw(amount)`. Reject non-positive amounts and overdrafts with `ValueError`.
