@@ -33,3 +33,21 @@ withdrawals larger than the balance.
 
 Create class `Account` with `owner`, `balance`, `deposit(amount)`, and
 `withdraw(amount)`. Reject non-positive amounts and overdrafts with `ValueError`.
+
+---
+
+# Problem 2: Employee Directory Record
+
+**Difficulty:** Easy
+
+**Folder:** `t07-p02-employee-directory-record`
+
+## Industry Scenario
+
+An HR directory prints employees in lists and logs. Developers need readable output
+for users and unambiguous output for debugging.
+
+## Problem Statement
+
+Create `Employee(emp_id, name, dept, salary)` with `__str__` (for humans) and
+`__repr__` (for developers).
