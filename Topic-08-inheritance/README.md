@@ -52,3 +52,24 @@ Rs. 2,000 per direct report) differently, but both share common employee data.
 Create `Employee(name, base_salary)` with `monthly_pay()`. Subclass
 `Engineer(bonus_pct)` and `Manager(team_size)`. Use `super().__init__` and
 extend, not duplicate, the parent logic.
+
+---
+
+# Problem 3: Audit, Timestamp and Soft-Delete Mixins for Hospital Billing
+
+**Difficulty:** Hard
+
+**Folder:** `t08-p03-audit-timestamp-soft-delete-mixins`
+
+## Industry Scenario
+
+Compliance requires every hospital invoice to be stamped with creation time,
+audited on save, and soft-deleted instead of permanently removed. Several models
+need the same behaviors.
+
+## Problem Statement
+
+Build cooperative mixins `TimestampMixin`, `AuditMixin`, `SoftDeleteMixin`, and
+a `Base` model. Create `Invoice(AuditMixin, TimestampMixin, SoftDeleteMixin, Base)`.
+Each `save()` calls `super().save()`. Print the method resolution order and the
+order in which each step runs.
