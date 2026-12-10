@@ -71,3 +71,23 @@ Create `Cart` with a class attribute `TAX_RATE = 0.18`, instance list of items,
 `add_item(name, price, qty)`, a `@classmethod from_items(items)` constructor, and
 a `@staticmethod format_money(value)`. Provide `subtotal`, `tax`, and `total` as
 properties.
+
+---
+
+# Problem 4: Parking Lot Management
+
+**Difficulty:** Intermediate
+
+**Folder:** `t07-p04-parking-lot-management`
+
+## Industry Scenario
+
+A mall parking system issues tickets, tracks free slots, and charges Rs. 30 per
+hour when a car leaves.
+
+## Problem Statement
+
+Create `ParkingLot(capacity)` with `park(plate) -> ticket_id`,
+`leave(ticket_id, hours) -> fee`, and read-only property `available_slots`. A full
+lot raises `LotFullError`; an unknown ticket raises `InvalidTicketError`. Ticket
+IDs increase from 1.
