@@ -1,0 +1,20 @@
+[project]
+name = "bulk-import-exception-group"
+version = "0.1.0"
+description = "Bulk customer import aggregating errors with ExceptionGroup and except*"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+mypy_path = "src"
