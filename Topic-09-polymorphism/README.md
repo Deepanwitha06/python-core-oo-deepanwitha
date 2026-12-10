@@ -51,3 +51,23 @@ rules. The checkout code must not change when a new method is added.
 Implement `CardPayment` (2 percent fee), `UpiPayment` (no fee), and
 `WalletPayment` (deducts from a wallet balance), each with `pay(amount) -> str`.
 Write `checkout(methods, amount)` using duck typing only.
+
+---
+
+# Problem 3: Report Exporters Using ABC and a Factory
+
+**Difficulty:** Hard
+
+**Folder:** `t09-p03-report-exporters-abc-factory`
+
+## Industry Scenario
+
+A reporting service exports the same data as CSV, JSON, or HTML depending on
+what the client asks for. New formats are requested every quarter.
+
+## Problem Statement
+
+Define abstract `Exporter` with `export(rows) -> str`, and implementations
+`CsvExporter`, `JsonExporter`, and `HtmlExporter`. Write `get_exporter(extension)`
+that returns the right object; unsupported extensions raise
+`UnsupportedFormatError`. Instantiating `Exporter` itself must fail.
