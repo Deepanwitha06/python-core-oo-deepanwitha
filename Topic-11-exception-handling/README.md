@@ -52,3 +52,24 @@ and the file must always be closed and a temporary lock removed, even on failure
 Process a file where each row has `id,amount`. Collect row-level failures as
 `(line_number, message)` and keep going. Use `with` and `try/finally` to
 guarantee clean-up. Define `InvalidAmountError`.
+
+---
+
+# Problem 3: Consistent API Error Responses
+
+**Difficulty:** Hard
+
+**Folder:** `t11-p03-api-error-responses`
+
+## Industry Scenario
+
+A public API leaked database error text to clients and returned different error
+shapes from different endpoints. The platform team wants one error contract.
+
+## Problem Statement
+
+Create `AppError` with subclasses `UserNotFound` (404) and `ServiceUnavailable`
+(503). Write `to_response(exc) -> (status, body)`. Wrap a low-level
+`TimeoutError` using `raise ServiceUnavailable(...) from exc` and log the
+original cause, but never expose it in the body. Unknown exceptions return a
+generic 500.
