@@ -91,3 +91,24 @@ Create `ParkingLot(capacity)` with `park(plate) -> ticket_id`,
 `leave(ticket_id, hours) -> fee`, and read-only property `available_slots`. A full
 lot raises `LotFullError`; an unknown ticket raises `InvalidTicketError`. Ticket
 IDs increase from 1.
+
+---
+
+# Problem 5: Money Value Object for a Billing System
+
+**Difficulty:** Hard
+
+**Folder:** `t07-p05-money-value-object`
+
+## Industry Scenario
+
+A billing platform lost money because amounts in different currencies were added
+together as plain numbers. The fix is a `Money` type that refuses invalid
+arithmetic.
+
+## Problem Statement
+
+Implement `Money(amount: Decimal, currency: str)` with `__add__`, `__sub__`,
+`__mul__` (by `int`), `__eq__`, `__lt__`, `__hash__`, and `__repr__`. Adding
+different currencies raises `CurrencyMismatchError`. The object must be immutable
+and usable in sets and as dict keys.
