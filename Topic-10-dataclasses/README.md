@@ -33,3 +33,22 @@ be modified after loading and must be sortable by price.
 
 Create `@dataclass(frozen=True) Product(sku, name, price)`. Sort a list by
 price. Show that assigning to a field raises `FrozenInstanceError`.
+
+---
+
+# Problem 2: Patient Record with Safe Defaults
+
+**Difficulty:** Easy
+
+**Folder:** `t10-p02-patient-default-factory`
+
+## Industry Scenario
+
+A clinic system once showed one patient's allergies on another patient's chart,
+because a list was shared as a default value.
+
+## Problem Statement
+
+Create `Patient(name, age, allergies)` as a dataclass where `allergies` defaults
+to an empty list using `field(default_factory=list)`. Prove that two patients
+do not share the list.
