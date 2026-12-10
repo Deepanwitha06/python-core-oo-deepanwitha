@@ -73,3 +73,22 @@ Create `AppError` with subclasses `UserNotFound` (404) and `ServiceUnavailable`
 `TimeoutError` using `raise ServiceUnavailable(...) from exc` and log the
 original cause, but never expose it in the body. Unknown exceptions return a
 generic 500.
+
+---
+
+# Problem 4: Bulk Customer Import with ExceptionGroup
+
+**Difficulty:** Hard
+
+**Folder:** `t11-p04-bulk-import-exception-group`
+
+## Industry Scenario
+
+A CRM imports thousands of customer records. Users want one report listing
+every problem, grouped by type, instead of failing on the first bad record.
+
+## Problem Statement
+
+Validate each record, collect the errors, and raise one `ExceptionGroup` at the
+end. Handle them with `except*` clauses for `ValueError` and `KeyError`.
+Requires Python 3.11 or newer.
