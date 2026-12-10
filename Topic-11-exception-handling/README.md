@@ -92,3 +92,22 @@ every problem, grouped by type, instead of failing on the first bad record.
 Validate each record, collect the errors, and raise one `ExceptionGroup` at the
 end. Handle them with `except*` clauses for `ValueError` and `KeyError`.
 Requires Python 3.11 or newer.
+
+---
+
+# Problem 5: Order Fulfillment with Rollback of Completed Steps
+
+**Difficulty:** Hard
+
+**Folder:** `t11-p05-order-fulfillment-saga`
+
+## Industry Scenario
+
+Fulfilling an order reserves stock, charges the card, and creates a shipment.
+If shipment creation fails, the customer must be refunded and the stock released.
+
+## Problem Statement
+
+Implement a Saga runner. Each step has an `action` and a `compensate`. On
+failure, run the compensations of the completed steps in reverse order,
+recording a log. Compensation failures are logged and do not stop the others.
