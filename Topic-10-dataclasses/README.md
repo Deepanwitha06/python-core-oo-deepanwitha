@@ -52,3 +52,22 @@ because a list was shared as a default value.
 Create `Patient(name, age, allergies)` as a dataclass where `allergies` defaults
 to an empty list using `field(default_factory=list)`. Prove that two patients
 do not share the list.
+
+---
+
+# Problem 3: Order with Validated Line Items
+
+**Difficulty:** Intermediate
+
+**Folder:** `t10-p03-line-item-order-validation`
+
+## Industry Scenario
+
+An order service must reject impossible data, such as zero quantities, before
+it reaches the payment system.
+
+## Problem Statement
+
+Create `LineItem(sku, qty, unit_price)` and `Order(order_id, items)`
+dataclasses. `__post_init__` validates that `qty` is positive and the price is
+not negative. `Order.total` is a computed property.
