@@ -33,3 +33,22 @@ bikes do not.
 Create base class `Vehicle(name, daily_rate)` with `rent_cost(days)`. Subclass
 `Car` (adds insurance of 300 per day) and `Bike`. Car daily rate is 2000 and bike
 daily rate is 500.
+
+---
+
+# Problem 2: Payroll for Engineers and Managers
+
+**Difficulty:** Intermediate
+
+**Folder:** `t08-p02-payroll-engineers-managers`
+
+## Industry Scenario
+
+Payroll treats engineers (performance bonus) and managers (team allowance of
+Rs. 2,000 per direct report) differently, but both share common employee data.
+
+## Problem Statement
+
+Create `Employee(name, base_salary)` with `monthly_pay()`. Subclass
+`Engineer(bonus_pct)` and `Manager(team_size)`. Use `super().__init__` and
+extend, not duplicate, the parent logic.
