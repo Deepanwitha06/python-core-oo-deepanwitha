@@ -1,0 +1,9 @@
+[project]
+name = "webhook-payload-validator"
+version = "0.1.0"
+description = "Runtime webhook validation using TypedDict and type hints"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
