@@ -71,3 +71,24 @@ Define abstract `Exporter` with `export(rows) -> str`, and implementations
 `CsvExporter`, `JsonExporter`, and `HtmlExporter`. Write `get_exporter(extension)`
 that returns the right object; unsupported extensions raise
 `UnsupportedFormatError`. Instantiating `Exporter` itself must fail.
+
+---
+
+# Problem 4: Airline Dynamic Pricing Strategies
+
+**Difficulty:** Hard
+
+**Folder:** `t09-p04-airline-dynamic-pricing`
+
+## Industry Scenario
+
+An airline adjusts fares with several rules at once: last-minute surcharge,
+early-bird discount, festival season markup, and loyalty-tier discount. Business
+teams add or retire rules every month.
+
+## Problem Statement
+
+Implement a `PricingStrategy` interface and strategies `LastMinute` (plus 40
+percent when departure is within 7 days), `EarlyBird` (minus 15 percent when
+more than 60 days away), and `Loyalty` (Gold minus 5 percent).
+`price(base, context, strategies)` applies applicable strategies in order.
